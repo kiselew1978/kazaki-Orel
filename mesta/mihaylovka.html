@@ -6,7 +6,7 @@
 <meta property="og:title" content="Михайловка"><meta property="og:description" content="Хутор Сретенского прихода, ныне деревня Михайловка Орловского муниципального округа (Лавровский сельсовет), в 15 км к юго-востоку от Орла. В 1902 г. там крестили детей Ставцевых."><meta property="og:type" content="website">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <script>try{if(localStorage.getItem('kaz-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
-<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js" defer></script>
+<link rel="stylesheet" href="../assets/site.css"><script src="../assets/map-config.js"></script><script src="../assets/map.js" defer></script>
 </head><body>
 <header class="mast"><div class="bar"><a class="brand" href="../index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M12 56 L32 8 L52 56"/><path d="M18 40 H46"/><path d="M32 8 V56"/></g><circle cx="32" cy="8" r="3" fill="currentColor"/></svg>Орловские казаки и драгуны</a>
 <nav aria-label="Разделы"><a href="../index.html">Главная</a><a href="../slobody.html">Две слободы</a><a href="../dokumenty.html">Документы</a><a href="../familii.html">Фамилии</a><a href="../mesta.html" class=on>Места</a><a href="../dna.html">Y-ДНК</a><a href="../gipotezy.html">Гипотезы</a><a href="../istochniki.html">Источники</a><a href="../zakazat.html">Что заказать</a><a href="../about.html">О проекте</a></nav>
@@ -14,17 +14,10 @@
 <main><div class="crumbs"><a href="../index.html">Главная</a> › <a href="../mesta.html">Места</a> › Михайловка</div><h1>Михайловка</h1><p class="kicker2">Хутор Сретенского прихода; ныне деревня Орловского округа</p>
 <p class="lead">Хутор Сретенского прихода, ныне деревня Михайловка Орловского муниципального округа (Лавровский сельсовет), в 15 км к юго-востоку от Орла. В 1902 г. там крестили детей Ставцевых.</p><p>В метрической книге Сретенской церкви 1902 г. из хутора Михайловки записаны рождения у Ивана, Кузьмы и Михаила Ставцевых. Хутор — это нынешняя деревня Михайловка.</p>
 <div class="gal"><p class="small">Свободных фотографий этого места мы пока не нашли.</p></div>
-<div class="lmap" style="height:340px" data-pts='[{"n": "Михайловка", "u": "", "a": 52.87993, "o": 36.16043, "x": false}]' data-zoom="13"></div><p class="small">Карта © участники <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>. Пустой кружок — место указано приблизительно.</p><p><a href="https://yandex.ru/maps/?pt=36.16043,52.87993&amp;z=14&amp;l=map" target="_blank" rel="noopener">Открыть в Яндекс Картах</a> · <a href="https://www.openstreetmap.org/?mlat=52.87993&amp;mlon=36.16043#map=14/52.87993/36.16043" target="_blank" rel="noopener">в OpenStreetMap</a></p>
+<div class="lmap" style="height:340px" data-pts='[{"n": "Михайловка", "u": "", "a": 52.87993, "o": 36.16043, "x": false}]' data-zoom="13"></div><p class="small lmap-note"><span class="lmap-src">Карта © участники <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.</span> Пустой кружок — место указано приблизительно.</p><p><a href="https://yandex.ru/maps/?pt=36.16043,52.87993&amp;z=14&amp;l=map" target="_blank" rel="noopener">Открыть в Яндекс Картах</a> · <a href="https://www.openstreetmap.org/?mlat=52.87993&amp;mlon=36.16043#map=14/52.87993/36.16043" target="_blank" rel="noopener">в OpenStreetMap</a></p>
 <h2>Документы на этом сайте</h2><ul><li><a href="../dokumenty/sretenye.html">1850–1903 · Ветровы, Ставцевы и Киселевы XIX – начала XX в.: ревизии и метрики</a></li></ul>
 <h2>Ссылки</h2><ul><li><a href="https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0_%28%D0%9E%D1%80%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%29" target=_blank rel=noopener>Михайловка (Орловский район) — Википедия</a></li></ul><p class="small">Сведения: Википедия; документы этого сайта.</p>
-<script>
-window.addEventListener('load',function(){if(!window.L)return;document.querySelectorAll('.lmap').forEach(function(el){
-var pts=JSON.parse(el.dataset.pts),m=L.map(el,{scrollWheelZoom:false});m.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
-L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap'}).addTo(m);
-var b=[];pts.forEach(function(p){var c=L.circleMarker([p.a,p.o],{radius:8,weight:2,color:'#7a2e1d',fillColor:p.x?'#fff':'#b5532f',fillOpacity:.9}).addTo(m);
-c.bindTooltip(p.n);if(p.u)c.on('click',function(){location.href=p.u});b.push([p.a,p.o]);});
-var z=el.dataset.zoom;if(b.length===1)m.setView(b[0],z!=='null'?+z:13);else m.fitBounds(b,{padding:[30,30]});});});
-</script></main>
+</main>
 <footer><p><b>Александр Владимирович Киселев</b> · Орловские казаки и драгуны XVII века: Пятницкая и Покровская слободы · сводка на 24.12.2026</p>
 <p>Сайт собран из рабочего файла исследования. Сведения о живых людях не публикуются. <a href="../about.html">О проекте и как помочь</a></p></footer>
 <script src="../assets/site.js"></script>
