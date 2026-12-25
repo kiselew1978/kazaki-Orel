@@ -2,4 +2,4 @@
 // Чтобы перейти на Яндекс Карты, впишите ключ JavaScript API между кавычками, например:
 // window.YMAPS_KEY = 'abcd1234-....';
 // Пустая строка — карты OpenStreetMap (как сейчас).
-window.YMAPS_KEY = '';
+window.YMAPS_KEY = '700b71a8-5325-4df3-9ee1-6cb54baf48b9';
