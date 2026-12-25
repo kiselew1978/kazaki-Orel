@@ -18,7 +18,7 @@
 <div class="note">Фотографии и карты — со <a href="https://commons.wikimedia.org/wiki/Category:Oryol" target="_blank" rel="noopener">Викисклада</a>, в общественном достоянии или под свободными лицензиями; автор и лицензия указаны под каждым снимком. Снимки с sobory.ru, pastvu.com и других сайтов не копируются — даны только ссылки. Есть свои фотографии Лужков, Половца, Сретенья или Луплена? <a href="about.html">Напишите</a>.</div>
 <script>
 window.addEventListener('load',function(){if(!window.L)return;document.querySelectorAll('.lmap').forEach(function(el){
-var pts=JSON.parse(el.dataset.pts),m=L.map(el,{scrollWheelZoom:false});
+var pts=JSON.parse(el.dataset.pts),m=L.map(el,{scrollWheelZoom:false});m.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap'}).addTo(m);
 var b=[];pts.forEach(function(p){var c=L.circleMarker([p.a,p.o],{radius:8,weight:2,color:'#7a2e1d',fillColor:p.x?'#fff':'#b5532f',fillOpacity:.9}).addTo(m);
 c.bindTooltip(p.n);if(p.u)c.on('click',function(){location.href=p.u});b.push([p.a,p.o]);});
