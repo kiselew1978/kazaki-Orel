@@ -37,10 +37,10 @@ h2{font-size:1.6rem;border-bottom:1px solid var(--line);padding-bottom:.25em}
 h3{font-size:1.25rem}
 p{margin:.6em 0}
 .mast{background:var(--mast);color:var(--mast-ink);position:sticky;top:0;z-index:20;box-shadow:0 1px 0 #0003}
-.mast .bar{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:1.2rem;padding:.55rem 1rem;flex-wrap:wrap}
+.mast .bar{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:1rem;padding:.55rem 1rem;flex-wrap:wrap}
 .brand{color:var(--mast-ink);text-decoration:none;font-family:var(--serif);font-size:1.15rem;display:flex;align-items:center;gap:.5rem;white-space:nowrap}
 .brand svg{width:30px;height:30px}
-.mast nav{display:flex;flex-wrap:wrap;gap:.15rem .9rem;font-family:var(--ui);font-size:.92rem}
+.mast nav{display:flex;flex-wrap:wrap;gap:.15rem .75rem;font-family:var(--ui);font-size:.9rem}
 .mast nav a{color:var(--mast-ink);text-decoration:none;opacity:.85;padding:.15rem 0;border-bottom:2px solid transparent}
 .mast nav a:hover,.mast nav a.on{opacity:1;border-bottom-color:#d9a35f}
 .mast .tools{margin-left:auto;display:flex;gap:.5rem}
@@ -112,3 +112,15 @@ footer{border-top:1px solid var(--line);margin-top:2rem;padding:1.2rem 1rem;font
 .mini{font-family:var(--ui);font-size:.85rem;color:var(--soft)}
 dl.facts{display:grid;grid-template-columns:max-content 1fr;gap:.3rem 1rem;font-family:var(--ui);font-size:.92rem}
 dl.facts dt{color:var(--soft)}dl.facts dd{margin:0}
+/* Места */
+a.pl{color:inherit;text-decoration:underline dotted var(--accent2);text-underline-offset:2px}
+a.pl:hover{color:var(--accent)}
+.small{font-family:var(--ui);font-size:.82rem;color:var(--soft)}
+.kicker2{font-family:var(--ui);letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;color:var(--accent2);margin:-.4rem 0 .6rem}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem;margin:1.2rem 0}
+.ph{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.ph img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;background:#ece6da}
+.ph figcaption{padding:.55rem .8rem;font-size:.92rem}
+.ph .src{display:block;font-family:var(--ui);font-size:.75rem;color:var(--soft);margin-top:.25rem}
+.lmap{border:1px solid var(--line);border-radius:10px;margin:1rem 0 .3rem;z-index:0}
+[data-theme=dark] .ph img{background:#222}
