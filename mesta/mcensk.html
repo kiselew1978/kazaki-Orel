@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru" data-theme="light"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мценск — Орловские казаки и драгуны</title>
+<meta name="description" content="После разорения 1615 г. служилые люди Орла числились в Мценске; в 1633 г. здесь прошёл обыск с показаниями более 350 человек."><meta name="author" content="Александр Владимирович Киселев">
+<meta property="og:title" content="Мценск"><meta property="og:description" content="После разорения 1615 г. служилые люди Орла числились в Мценске; в 1633 г. здесь прошёл обыск с показаниями более 350 человек."><meta property="og:type" content="website">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<script>try{if(localStorage.getItem('kaz-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js" defer></script>
+</head><body>
+<header class="mast"><div class="bar"><a class="brand" href="../index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M12 56 L32 8 L52 56"/><path d="M18 40 H46"/><path d="M32 8 V56"/></g><circle cx="32" cy="8" r="3" fill="currentColor"/></svg>Орловские казаки и драгуны</a>
+<nav aria-label="Разделы"><a href="../index.html">Главная</a><a href="../slobody.html">Две слободы</a><a href="../dokumenty.html">Документы</a><a href="../familii.html">Фамилии</a><a href="../mesta.html" class=on>Места</a><a href="../dna.html">Y-ДНК</a><a href="../gipotezy.html">Гипотезы</a><a href="../istochniki.html">Источники</a><a href="../zakazat.html">Что заказать</a><a href="../about.html">О проекте</a></nav>
+<div class="tools"><button id="theme" type="button" aria-label="Светлая или тёмная тема">Тема</button></div></div></header>
+<main><div class="crumbs"><a href="../index.html">Главная</a> › <a href="../mesta.html">Места</a> › Мценск</div><h1>Мценск</h1><p class="kicker2">Город</p>
+<p class="lead">После разорения 1615 г. служилые люди Орла числились в Мценске; в 1633 г. здесь прошёл обыск с показаниями более 350 человек.</p>
+<div class="gal"></div>
+<div class="lmap" style="height:340px" data-pts='[{"n": "Мценск", "u": "", "a": 53.27833, "o": 36.575, "x": false}]' data-zoom="9"></div><p class="small">Карта © участники <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>. Пустой кружок — место указано приблизительно.</p><p><a href="https://yandex.ru/maps/?pt=36.575,53.27833&amp;z=11&amp;l=map" target="_blank" rel="noopener">Открыть в Яндекс Картах</a> · <a href="https://www.openstreetmap.org/?mlat=53.27833&amp;mlon=36.575#map=14/53.27833/36.575" target="_blank" rel="noopener">в OpenStreetMap</a></p>
+<h2>Документы на этом сайте</h2><ul><li><a href="../dokumenty/obysk-1633.html">1633 · Обыск 1633 г.: мценские и орловские служилые люди (дело Марьенка)</a></li></ul>
+<h2>Ссылки</h2><ul><li><a href="https://ru.wikipedia.org/wiki/%D0%9C%D1%86%D0%B5%D0%BD%D1%81%D0%BA" target=_blank rel=noopener>Мценск — Википедия</a></li></ul><p class="small">Сведения: Википедия; документы этого сайта.</p>
+<script>
+window.addEventListener('load',function(){if(!window.L)return;document.querySelectorAll('.lmap').forEach(function(el){
+var pts=JSON.parse(el.dataset.pts),m=L.map(el,{scrollWheelZoom:false});m.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap'}).addTo(m);
+var b=[];pts.forEach(function(p){var c=L.circleMarker([p.a,p.o],{radius:8,weight:2,color:'#7a2e1d',fillColor:p.x?'#fff':'#b5532f',fillOpacity:.9}).addTo(m);
+c.bindTooltip(p.n);if(p.u)c.on('click',function(){location.href=p.u});b.push([p.a,p.o]);});
+var z=el.dataset.zoom;if(b.length===1)m.setView(b[0],z!=='null'?+z:13);else m.fitBounds(b,{padding:[30,30]});});});
+</script></main>
+<footer><p><b>Александр Владимирович Киселев</b> · Орловские казаки и драгуны XVII века: Пятницкая и Покровская слободы · сводка на 24.12.2026</p>
+<p>Сайт собран из рабочего файла исследования. Сведения о живых людях не публикуются. <a href="../about.html">О проекте и как помочь</a></p></footer>
+<script src="../assets/site.js"></script>
+</body></html>
